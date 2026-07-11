@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node -v)",
+      "PowerShell(npm -v)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Program Files\\\\nodejs\",\"C:\\\\Program Files \\(x86\\)\\\\nodejs\",\"$env:APPDATA\\\\nvm\",\"$env:LOCALAPPDATA\\\\Programs\" -ErrorAction SilentlyContinue | Select-Object FullName)",
+      "PowerShell(winget install -e --id OpenJS.NodeJS.LTS --accept-source-agreements --accept-package-agreements)",
+      "Bash(cat > \"/c/Users/moham/OneDrive/Desktop/Audit Integrity/.claude/launch.json\" 2>/dev/null; ls \"/c/Users/moham/OneDrive/Desktop/Audit Integrity/.claude\" 2>&1)",
+      "mcp__Claude_Browser__preview_start",
+      "Bash(ls \"/c/Program Files/nodejs\" | head -20)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Name node -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Id 9608 -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
